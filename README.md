@@ -19,7 +19,7 @@
 
 ## 🌍 About
 
-**I measure environmental change from orbit and verify it on the ground.**
+
 
 My work links satellite data, laboratory analysis, and field surveys to answer one question: what is happening to Nepal's air, water, land, and wildlife, and what should be done about it?
 
