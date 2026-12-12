@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0d1f17,40:1b5e20,75:558b2f,100:00838f&text=Charan%20Bhattarai&fontSize=46&fontColor=f4ecd8&fontAlignY=38&desc=Environmental%20Phenomenon%20 Enthusiast%20%C2%B7%20Nepal&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Charan Bhattarai, Environmental Phenomenon Enthusiast, Nepal"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0d1f17,40:1b5e20,75:558b2f,100:00838f&text=Charan%20Bhattarai&fontSize=46&fontColor=f4ecd8&fontAlignY=38&desc=Environmental%20Enthusiast%20%C2%B7%20Nepal&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Charan Bhattarai, Environmental Phenomenon Enthusiast, Nepal"/>
 
 <a href="https://github.com/chara1243">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=7CB342&center=true&vCenter=true&width=720&height=40&lines=Satellite+data+%E2%86%92+field+evidence;Air+quality+%C2%B7+Drought+%C2%B7+Land+cover+%C2%B7+Wildlife;Measuring+environmental+change+in+Nepal" alt="Typing headline"/>
