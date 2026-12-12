@@ -6,7 +6,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=7CB342&center=true&vCenter=true&width=720&height=40&lines=Satellite+data+%E2%86%92+field+evidence;Air+quality+%C2%B7+Drought+%C2%B7+Land+cover+%C2%B7+Wildlife;Measuring+environmental+change+in+Nepal" alt="Typing headline"/>
 </a>
 
-🌿 🌲 🌾 🦋 🌳 🦦 🐘 🦜 🍃 🌱 🐆 🌿 🌲 🌾 🦋 🌳
+
 
 ![Nepal](https://img.shields.io/badge/Based%20in-Nepal-1b5e20?style=for-the-badge&logo=googlemaps&logoColor=f4ecd8&labelColor=0d1f17)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-00838f?style=for-the-badge&logo=linkedin&logoColor=f4ecd8&labelColor=0d1f17)](https://www.linkedin.com/in/charan-bhattarai-a035a0223/)
@@ -56,7 +56,7 @@ My work links satellite data, laboratory analysis, and field surveys to answer o
 
 <div align="center">
 
-🌾 🌿 🍃 🌲 🌿 🌾
+
 
 </div>
 
